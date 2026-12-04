@@ -1,6 +1,10 @@
-# HashiCorp Vault Ansible Plugins
+# UNMAINTAINED
 
-[![ansible-test](https://github.com/flowerysong/ansible-flowerysong.hvault/actions/workflows/ansible-test.yml/badge.svg)](https://github.com/flowerysong/ansible-flowerysong.hvault/actions/workflows/ansible-test.yml)
+This was only ever lightly maintained (I doubt anyone besides my employer
+has even used it) but now that we have finished migrating from Vault to OpenBao
+I no longer have any reason to maintain this version of the collection.
+
+# HashiCorp Vault Ansible Plugins
 
 This [Ansible](https://www.ansible.com/) collection implements
 a number of plugins for interacting with [HashiCorp
